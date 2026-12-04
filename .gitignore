@@ -1,0 +1,11 @@
+# compiled program
+Bank_Account_Manager
+*.o
+*.exe
+*.dSYM/
+# runtime data file (created by the program)
+bank.dat
+# editor / OS files
+.DS_Store
+.idea/
+.vscode/
